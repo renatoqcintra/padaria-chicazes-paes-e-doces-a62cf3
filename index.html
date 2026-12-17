@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padaria Chicazes Pães e Doces</title>
+<meta name="description" content="Padaria Chicazes Pães e Doces — Padaria — em Aviacao, Araçatuba — nota 4,6">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f8efdf%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%232b211b%22%3EPC%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f8efdf; --fg:#2b211b; --muted:#6e5d52; --line:#e2d4ba; --coffee:#3a2418; --butter:#d99e3e; --display:'Young Serif', Georgia, serif; --body:'DM Sans', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center}
+header .brand{font-family:var(--display);font-size:1.7rem;color:var(--coffee)}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.95rem}
+.hero{padding:64px 0;text-align:center}
+.eyebrow{display:inline-block;color:var(--butter);font-family:var(--display);font-style:italic;margin-bottom:14px;font-size:1.1rem}
+h1{font-family:var(--display);font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.05;margin:0 0 22px;color:var(--coffee);font-weight:400}
+.name-long{font-size:clamp(2rem,4.5vw,3.2rem)}
+.intro{font-size:1.15rem;color:var(--muted);max-width:54ch;margin:0 auto 26px}
+.btn{display:inline-block;padding:14px 28px;background:var(--coffee);color:#fff;border-radius:999px;text-decoration:none;font-weight:600;border:none;cursor:pointer;font-size:1rem}
+.btn.outline{background:transparent;border:1px solid var(--coffee);color:var(--coffee)}
+.hero-photo,.hero-fallback{margin:32px auto 0;width:340px;height:340px;border-radius:50%;background:var(--butter);overflow:hidden;border:8px solid #fff;box-shadow:0 18px 50px -20px rgba(0,0,0,.3)}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:5rem;color:#fff}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:24px;color:var(--muted);font-family:var(--display);font-style:italic}
+.proof strong{color:var(--coffee);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.4rem;margin:0 0 28px;text-align:center;font-weight:400}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.services li{padding:28px;background:#fff;border-radius:14px;text-align:center}
+.services li strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:6px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;text-align:center}
+.steps li{padding:24px}
+.steps li .num{display:inline-block;background:var(--butter);color:#fff;width:36px;height:36px;border-radius:50%;text-align:center;line-height:36px;font-weight:700;margin-bottom:8px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.review{padding:24px;background:#fff;border-radius:14px;text-align:center}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px;justify-content:center}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--coffee);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 16px;font-weight:400;text-align:center}
+.hours th{font-weight:600}
+.hours tr.is-today th{color:var(--coffee);font-weight:700}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips li{padding:6px 14px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:.9rem}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line);text-align:center}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.15rem}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--coffee);color:#fff;border-top:none}
+.cta h2{font-family:var(--display);color:#fff;font-weight:400}
+.cta .btn{background:var(--butter);color:var(--coffee)}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f8efdf;
+  --g-ink: #2b211b;
+  --g-muted: color-mix(in srgb, #2b211b 50%, #f8efdf);
+  --g-line: color-mix(in srgb, #2b211b 12%, #f8efdf);
+  --g-card: color-mix(in srgb, #f8efdf 70%, #2b211b 4%);
+  --sans: 'Young Serif', 'DM Sans', system-ui, sans-serif;
+  --serif: 'Young Serif', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Padaria Chicazes Pães e Doces</div><nav><a href="#sobre">Sobre</a><a href="#dacasa">Da casa</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <span class="eyebrow">Cafe, padaria e doceria · Aviacao, Araçatuba</span>
+  <h1 class="">Padaria Chicazes Pães e Doces: o cafe que abre o dia</h1>
+  <p class="intro">Em Aviacao, Araçatuba, pao fresco, cafe forte e mesa com calma.</p>
+  <a href="#contato" class="btn">Ver cardapio</a>
+  <p class="proof"><strong>4,6</strong> com 721 avaliacoes no Google</p>
+  <img class="hero-photo" src="assets/foto-1.png" alt="Padaria Chicazes Pães e Doces" loading="eager" decoding="async">
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Aviacao, Araçatuba, pao fresco, cafe forte e mesa com calma.</p></section>
+
+<section id="dacasa"><h2>Da casa</h2><ul class="services"><li><strong>Cafe da manha</strong><span>Pao, bolo, ovo, fruta, cafe e cha.</span></li><li><strong>Almoco</strong><span>Prato feito e opcoes.</span></li><li><strong>Confeitaria</strong><span>Bolos, doces e encomendas.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Chegada</strong><div>Mesa a sua escolha.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Pedido</strong><div>No balcao ou na mesa.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Sair</strong><div>Cafe na mão, sem pressa.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">TF</span><div><strong>Totti Forros</strong><span class="when">2 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Amo essa padaria. Sempre fui  Muito bem atendida. Tudo ali é maravilhoso. Melhor pão de araçatuba. Tudo fresquinho, salgados, doces. Amo os bolos de aniversários. Vocês estao de parabéns. Toda a equipe em conjunta da padaria. Salgadas deliciosos  e doces bem feitos. 👏👏👏👏👏 …</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">VD</span><div><strong>vanessa designer</strong><span class="when">4 meses atrás</span><span class="rating" aria-label="1 estrelas">★☆☆☆☆</span></div></div>
+      <blockquote>Dentro da padaria não corresponde com a fachada , barulho muito alto dos freezers bem ao lado das mesas, lanches servidos em pratos e copos descartáveis, suco servido quente, não é oferecido gelo, eles mandam a gente ir lá na maquina de gelo pegar se a gente quiser, e preços caros, 1 cafe da manhã simples com 1 misto, 1 salgado, 1 suco, 1 capuccino e 3 carolinas deu 67 reais, um absurdo pelo nível de experiência horrível que oferecem. Decepcionante.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">JJ</span><div><strong>Jayne Jy</strong><span class="when">2 meses atrás</span><span class="rating" aria-label="1 estrelas">★☆☆☆☆</span></div></div>
+      <blockquote>Atendentes tristes, desorganização no controle do que o cliente consumiu, não tem chapa pão com requeijão com crostinha, não tem café (só de máquina), não tem suco natural... Um milagre ter pão, porque tudo que pedi, não tinha kkk<br>Ambiente sujo, mesas sujas.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">EP</span><div><strong>Elieldo Pereira</strong><span class="when">3 meses atrás</span><span class="rating" aria-label="1 estrelas">★☆☆☆☆</span></div></div>
+      <blockquote>Péssimo atendimento,as atendente não atendem pessoas de cor , fiquei mais de 15 minutos a espera e elas na conversa e ninguém me atendeu,tive de sair e procurar outro local para tomar meu café da manhã.</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">DL</span><div><strong>Duda Longue Machado</strong><span class="when">5 meses atrás</span><span class="rating" aria-label="4 estrelas">★★★★☆</span></div></div>
+      <blockquote>A comida é muito boa, mas não é um lugar adequado para você comer lá eu recomendo você levar pra comer na sua casa.</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>06:00–21:00</td></tr><tr class=" is-closed"><th>Terca</th><td>Fechado</td></tr><tr class=" "><th>Quarta</th><td>06:00–21:00</td></tr><tr class="is-today "><th>Quinta <em>hoje</em></th><td>06:00–21:00</td></tr><tr class=" "><th>Sexta</th><td>06:00–21:00</td></tr><tr class=" is-closed"><th>Sabado</th><td>Fechado</td></tr><tr class=" "><th>Domingo</th><td>06:00–12:00</td></tr></tbody>
+  </table></section>
+
+<section id="comodidades"><h2>Comodidades</h2><ul class="chips"><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul></section>
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Abre no domingo?</summary><p>Consulte horarios atualizados.</p></details><details class="faq-item"><summary>Faz encomenda?</summary><p>Sim, com antecedencia.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 4 fotos</div>
+      <h2>Fotos publicas do Padaria Chicazes Pães e Doces no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 4 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Whx8Yo0ABTGJfkbn5qgpG1fdz9aXuAJahziKoS9joPKWE0UjufxaPu7k-F1wdvEuYUvRh4FmSJWL6UhTicUl4k1qASMhTPQl4I2zLLEPa9NomJCIdpf9DiTSzIvF8M3xDuJuI37XQ=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.png" alt="Padaria Chicazes Pães e Doces — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocIpxmJbfFyZ5nNs6aYHmQW17lFRKx4trOO6LbwY2SymVw2Gmw=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.png" alt="Padaria Chicazes Pães e Doces — Foto de vanessa designer no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de vanessa designer no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjXTVBSYVMGJ5auAgDBA7SSvV5kwROA_JtQFB7U7xcl3Tg4VUk1C=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Padaria Chicazes Pães e Doces — Foto de Totti Forros no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Totti Forros no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a-/ALV-UjWseJ3IZqhzvPqlSxws5Hx4WBF_jknSmMCrVkNB7zjCkyfsMemx=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.jpg" alt="Padaria Chicazes Pães e Doces — Foto de Jayne Jy no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Jayne Jy no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>R. Maurício de Nassau, 970, Aviacao, Araçatuba - São Paulo, 16055-525</p>
+        <p><strong>Plus Code:</strong> RH36+P3 Aviacao, Araçatuba - SP</p>
+        <p><strong>Coordenadas:</strong> -21.195643, -50.4397519</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-21.195643,-50.4397519" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Padaria+Chicazes+P%C3%A3es+e+Doces/@-21.20799,-50.43902,13z/data=!4m6!3m5!1s0x949644078c798cd5:0xfb222e293ab9a3cb!8m2!3d-21.195643!4d-50.4397519!16s%2Fg%2F11c51rc4dy?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:18997854909">(18) 99785-4909</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5518997854909" target="_blank" rel="noopener">(18) 99785-4909</a></p>
+        
+        <p><strong>Site:</strong> <a href="https://www.facebook.com/chicazes.paesedoces" target="_blank" rel="noopener">https://www.facebook.com/chicazes.paesedoces</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Padaria</li><li>Loja de café</li><li>Confeitaria</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–21:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–21:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta (hoje)</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–21:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–21:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-ink)">06:00–12:00</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">4,6</span><span class="stars">★★★★★</span></div>
+        <p>721 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:71%"></i></span><span style="text-align:right;color:var(--g-muted)">71%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:19%"></i></span><span style="text-align:right;color:var(--g-muted)">19%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:6%"></i></span><span style="text-align:right;color:var(--g-muted)">6%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:1%"></i></span><span style="text-align:right;color:var(--g-muted)">1%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:2%"></i></span><span style="text-align:right;color:var(--g-muted)">2%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Padaria+Chicazes+P%C3%A3es+e+Doces/@-21.20799,-50.43902,13z/data=!4m6!3m5!1s0x949644078c798cd5:0xfb222e293ab9a3cb!8m2!3d-21.195643!4d-50.4397519!16s%2Fg%2F11c51rc4dy?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Banheiro com acessibilidade para pessoas em cadeira de rodas</li><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJ1Yx5jAdElpQRy6O5OikuIvs<br><strong>CID:</strong> 18096077007341855691<br><strong>Data ID:</strong> 0x949644078c798cd5:0xfb222e293ab9a3cb<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Padaria Chicazes Pães e Doces (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 17/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Ver cardapio</h2><a href="https://wa.me/5518997854909" class="btn">Ver cardapio</a></section>
+<footer><div>© 2026 Padaria Chicazes Pães e Doces — Aviacao, Araçatuba</div><div><a href="https://www.google.com/maps/place/Padaria+Chicazes+P%C3%A3es+e+Doces/@-21.20799,-50.43902,13z/data=!4m6!3m5!1s0x949644078c798cd5:0xfb222e293ab9a3cb!8m2!3d-21.195643!4d-50.4397519!16s%2Fg%2F11c51rc4dy?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Padaria Chicazes Pães e Doces","telephone":"(18) 99785-4909","address":{"@type":"PostalAddress","streetAddress":"R. Maurício de Nassau, 970","addressLocality":"Araçatuba","addressRegion":"São Paulo","postalCode":"16055-525","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.6,"reviewCount":721},"image":["assets/foto-1.png","assets/foto-2.png","assets/foto-3.jpg","assets/foto-4.jpg"],"geo":{"@type":"GeoCoordinates","latitude":-21.195643,"longitude":-50.4397519},"sameAs":["https://www.google.com/maps/place/Padaria+Chicazes+P%C3%A3es+e+Doces/@-21.20799,-50.43902,13z/data=!4m6!3m5!1s0x949644078c798cd5:0xfb222e293ab9a3cb!8m2!3d-21.195643!4d-50.4397519!16s%2Fg%2F11c51rc4dy?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D","https://www.facebook.com/chicazes.paesedoces"],"hasMap":"https://www.google.com/maps/place/Padaria+Chicazes+P%C3%A3es+e+Doces/@-21.20799,-50.43902,13z/data=!4m6!3m5!1s0x949644078c798cd5:0xfb222e293ab9a3cb!8m2!3d-21.195643!4d-50.4397519!16s%2Fg%2F11c51rc4dy?hl=pt&entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D","identifier":"ChIJ1Yx5jAdElpQRy6O5OikuIvs / 18096077007341855691 / 0x949644078c798cd5:0xfb222e293ab9a3cb","knowsAbout":["Padaria","Loja de café","Confeitaria"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Banheiro com acessibilidade para pessoas em cadeira de rodas","value":true},{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"06:00","closes":"12:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"Totti Forros"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Amo essa padaria. Sempre fui  Muito bem atendida. Tudo ali é maravilhoso. Melhor pão de araçatuba. Tudo fresquinho, salgados, doces. Amo os bolos de aniversários. Vocês estao de parabéns. Toda a equipe em conjunta da padaria. Salgadas deliciosos  e doces bem feitos. 👏👏👏👏👏 …","datePublished":"2026-10-16T00:42:16.138737Z"},{"@type":"Review","author":{"@type":"Person","name":"vanessa designer"},"reviewRating":{"@type":"Rating","ratingValue":1},"reviewBody":"Dentro da padaria não corresponde com a fachada , barulho muito alto dos freezers bem ao lado das mesas, lanches servidos em pratos e copos descartáveis, suco servido quente, não é oferecido gelo, eles mandam a gente ir lá na maquina de gelo pegar se a gente quiser, e preços caros, 1 cafe da manhã simples com 1 misto, 1 salgado, 1 suco, 1 capuccino e 3 carolinas deu 67 reais, um absurdo pelo nível de experiência horrível que oferecem. Decepcionante.","datePublished":"2026-08-09T14:23:30.416815Z"},{"@type":"Review","author":{"@type":"Person","name":"Jayne Jy"},"reviewRating":{"@type":"Rating","ratingValue":1},"reviewBody":"Atendentes tristes, desorganização no controle do que o cliente consumiu, não tem chapa pão com requeijão com crostinha, não tem café (só de máquina), não tem suco natural... Um milagre ter pão, porque tudo que pedi, não tinha kkk\nAmbiente sujo, mesas sujas.","datePublished":"2026-10-12T12:39:44.509661Z"},{"@type":"Review","author":{"@type":"Person","name":"Elieldo Pereira"},"reviewRating":{"@type":"Rating","ratingValue":1},"reviewBody":"Péssimo atendimento,as atendente não atendem pessoas de cor , fiquei mais de 15 minutos a espera e elas na conversa e ninguém me atendeu,tive de sair e procurar outro local para tomar meu café da manhã.","datePublished":"2026-08-18T11:41:51.57674Z"},{"@type":"Review","author":{"@type":"Person","name":"Duda Longue Machado"},"reviewRating":{"@type":"Rating","ratingValue":4},"reviewBody":"A comida é muito boa, mas não é um lugar adequado para você comer lá eu recomendo você levar pra comer na sua casa.","datePublished":"2026-07-11T00:50:31.053841Z"}]}</script>
+</body>
+</html>
